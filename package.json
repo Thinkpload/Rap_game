@@ -1,0 +1,13 @@
+{
+  "name": "rap-game",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Тренажёр фристайла: рифмы по сетке под бит",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^43.4.0"
+  }
+}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <title>Rap Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand">
+        <strong>Rap&nbsp;Game</strong>
+        <span id="source-label">метроном</span>
+      </div>
+      <button id="open-beats" class="ghost">Биты</button>
+    </header>
+
+    <main>
+      <div class="grid" id="grid">
+        <div class="rows" id="rows">
+          <div class="comet" id="comet"></div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="play" class="primary">Старт</button>
+        <div class="bpm">
+          <label>
+            Темп <output id="bpm-out">85</output> BPM
+            <input id="bpm" type="range" min="60" max="120" step="1" value="85" />
+          </label>
+          <button id="tap" class="ghost small">Тапнуть темп</button>
+        </div>
+      </div>
+
+      <p class="hint" id="hint">
+        Читай так, чтобы слово из правой колонки попадало на четвёртую долю.
+      </p>
+    </main>
+
+    <section class="panel" id="beats-panel" hidden>
+      <div class="panel-head">
+        <strong>Биты</strong>
+        <button id="close-beats" class="ghost small">Закрыть</button>
+      </div>
+
+      <div class="field">
+        <label for="client-id">Jamendo client_id</label>
+        <input id="client-id" type="text" placeholder="вставь свой client_id" spellcheck="false" />
+        <button id="save-client" class="ghost small">Сохранить</button>
+      </div>
+      <p class="micro">
+        Бесплатный ключ: <a href="#" id="devportal">developer.jamendo.com</a> → Sign up → создать
+        приложение → скопировать Client ID.
+      </p>
+
+      <div class="field">
+        <input id="query" type="text" placeholder="hiphop, trap, boombap, lofi…" spellcheck="false" />
+        <button id="search" class="primary small">Искать</button>
+      </div>
+
+      <div id="status" class="status"></div>
+      <div id="results" class="list"></div>
+
+      <div class="panel-head">
+        <strong>Скачанные</strong>
+      </div>
+      <div id="library" class="list"></div>
+    </section>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
